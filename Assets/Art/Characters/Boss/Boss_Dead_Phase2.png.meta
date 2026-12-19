@@ -1,0 +1,560 @@
+fileFormatVersion: 2
+guid: c244715d218a93647b9faac64460480b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1625651027691875544
+    second: Boss_Dead_Phase2_0
+  - first:
+      213: -4631690121899867918
+    second: Boss_Dead_Phase2_1
+  - first:
+      213: 8666931635377230294
+    second: Boss_Dead_Phase2_2
+  - first:
+      213: 1340338215092310387
+    second: Boss_Dead_Phase2_3
+  - first:
+      213: -4410223258338478225
+    second: Boss_Dead_Phase2_4
+  - first:
+      213: 7815374534552956088
+    second: Boss_Dead_Phase2_5
+  - first:
+      213: -8179441341395834544
+    second: Boss_Dead_Phase2_6
+  - first:
+      213: 2190984187829270717
+    second: Boss_Dead_Phase2_7
+  - first:
+      213: 6231762976941153487
+    second: Boss_Dead_Phase2_8
+  - first:
+      213: -2902900393968997936
+    second: Boss_Dead_Phase2_9
+  - first:
+      213: 7259557076408860335
+    second: Boss_Dead_Phase2_10
+  - first:
+      213: 8236109526913624621
+    second: Boss_Dead_Phase2_11
+  - first:
+      213: -769571505087641503
+    second: Boss_Dead_Phase2_12
+  - first:
+      213: -1511263497541344809
+    second: Boss_Dead_Phase2_13
+  - first:
+      213: 3074250265815249618
+    second: Boss_Dead_Phase2_14
+  - first:
+      213: -960191927244747132
+    second: Boss_Dead_Phase2_15
+  - first:
+      213: 5927871461569315229
+    second: Boss_Dead_Phase2_16
+  - first:
+      213: -569205362749407756
+    second: Boss_Dead_Phase2_17
+  - first:
+      213: 6083662730358408927
+    second: Boss_Dead_Phase2_18
+  - first:
+      213: -7567871940919390743
+    second: Boss_Dead_Phase2_19
+  - first:
+      213: -3156184822292729736
+    second: Boss_Dead_Phase2_20
+  - first:
+      213: -5957740398624137961
+    second: Boss_Dead_Phase2_21
+  - first:
+      213: 1283232758836177707
+    second: Boss_Dead_Phase2_22
+  - first:
+      213: 8231536678560814696
+    second: Boss_Dead_Phase2_23
+  - first:
+      213: 121390920971273576
+    second: Boss_Dead_Phase2_24
+  - first:
+      213: -3599395335332675593
+    second: Boss_Dead_Phase2_25
+  - first:
+      213: 6610600003295385838
+    second: Boss_Dead_Phase2_26
+  - first:
+      213: 4995070687488317912
+    second: Boss_Dead_Phase2_27
+  - first:
+      213: 2281553895990419041
+    second: Boss_Dead_Phase2_28
+  - first:
+      213: -3971755330878006336
+    second: Boss_Dead_Phase2_29
+  - first:
+      213: -2650500503394607277
+    second: Boss_Dead_Phase2_30
+  - first:
+      213: 4245234751571404489
+    second: Boss_Dead_Phase2_31
+  - first:
+      213: 3732090743031360420
+    second: Boss_Dead_Phase2_32
+  - first:
+      213: -8705308826243056348
+    second: Boss_Dead_Phase2_33
+  - first:
+      213: 8919008494681850105
+    second: Boss_Dead_Phase2_34
+  - first:
+      213: -8839034099146895753
+    second: Boss_Dead_Phase2_35
+  - first:
+      213: -3717904229436612524
+    second: Boss_Dead_Phase2_36
+  - first:
+      213: 4500362263231067548
+    second: Boss_Dead_Phase2_37
+  - first:
+      213: -6467311179870158616
+    second: Boss_Dead_Phase2_38
+  - first:
+      213: -3767100160225145015
+    second: Boss_Dead_Phase2_39
+  - first:
+      213: 6996060392757159441
+    second: Boss_Dead_Phase2_40
+  - first:
+      213: 5950206404755615097
+    second: Boss_Dead_Phase2_41
+  - first:
+      213: -8704051948874320728
+    second: Boss_Dead_Phase2_42
+  - first:
+      213: 9101102072957564464
+    second: Boss_Dead_Phase2_43
+  - first:
+      213: -1823906218575491203
+    second: Boss_Dead_Phase2_44
+  - first:
+      213: -1143392078627701404
+    second: Boss_Dead_Phase2_45
+  - first:
+      213: -5219826067749567634
+    second: Boss_Dead_Phase2_46
+  - first:
+      213: -2558158387535710019
+    second: Boss_Dead_Phase2_47
+  - first:
+      213: -5944587972469412103
+    second: Boss_Dead_Phase2_48
+  - first:
+      213: -666211774527457617
+    second: Boss_Dead_Phase2_49
+  - first:
+      213: 9217679817869997987
+    second: Boss_Dead_Phase2_50
+  - first:
+      213: 6402255281876678268
+    second: Boss_Dead_Phase2_51
+  - first:
+      213: 3846274175310491136
+    second: Boss_Dead_Phase2_52
+  - first:
+      213: -1719889538320760165
+    second: Boss_Dead_Phase2_53
+  - first:
+      213: 5453385489045587839
+    second: Boss_Dead_Phase2_54
+  - first:
+      213: 7299008121118536192
+    second: Boss_Dead_Phase2_55
+  - first:
+      213: 7804956391880356295
+    second: Boss_Dead_Phase2_56
+  - first:
+      213: -6268679052353350395
+    second: Boss_Dead_Phase2_57
+  - first:
+      213: -7293505742155366535
+    second: Boss_Dead_Phase2_58
+  - first:
+      213: -5078588610641507707
+    second: Boss_Dead_Phase2_59
+  - first:
+      213: 5444683305189375718
+    second: Boss_Dead_Phase2_60
+  - first:
+      213: 4098799326604617663
+    second: Boss_Dead_Phase2_61
+  - first:
+      213: -8966922790057048241
+    second: Boss_Dead_Phase2_62
+  - first:
+      213: 3019636630081281449
+    second: Boss_Dead_Phase2_63
+  - first:
+      213: -1036386729280552496
+    second: Boss_Dead_Phase2_64
+  - first:
+      213: -2646931429462529562
+    second: Boss_Dead_Phase2_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8235dadd0078079e0800000000000000
+      internalID: -1625651027691875544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f00976bf5ee8bfb0800000000000000
+      internalID: -4631690121899867918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1514b2760274870800000000000000
+      internalID: 8666931635377230294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37155755186d99210800000000000000
+      internalID: 1340338215092310387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67b19a105dbbc2c0800000000000000
+      internalID: -4410223258338478225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bca9a64bb9c57c60800000000000000
+      internalID: 7815374534552956088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_6
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059e4f0cf69cc7e80800000000000000
+      internalID: -8179441341395834544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_7
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8bf00b280f76e10800000000000000
+      internalID: 2190984187829270717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_8
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc1205096bab7650800000000000000
+      internalID: 6231762976941153487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dead_Phase2_9
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9e22fc873d6b7d0800000000000000
+      internalID: -2902900393968997936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 19db99cd3df635049a9185f7fc8d8601
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Dead_Phase2_0: -1625651027691875544
+      Boss_Dead_Phase2_1: -4631690121899867918
+      Boss_Dead_Phase2_2: 8666931635377230294
+      Boss_Dead_Phase2_3: 1340338215092310387
+      Boss_Dead_Phase2_4: -4410223258338478225
+      Boss_Dead_Phase2_5: 7815374534552956088
+      Boss_Dead_Phase2_6: -8179441341395834544
+      Boss_Dead_Phase2_7: 2190984187829270717
+      Boss_Dead_Phase2_8: 6231762976941153487
+      Boss_Dead_Phase2_9: -2902900393968997936
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

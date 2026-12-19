@@ -1,0 +1,48 @@
+BOSS FIGHT 2D - ASSET CREDITS
+=============================
+
+Third-party art
+---------------
+- Player character: "Martial Hero" asset pack by Luiz Melo, licence CC0 (Assets/Martial Hero/License.txt)
+  Link: https://assetstore.unity.com/packages/package/170422
+- Boss: "Wooden Arakocra" asset pack by Marcelo de Morais (MMDevelopers)     Assets/MMDevelopers
+  Link: https://assetstore.unity.com/packages/package/313865
+
+  The sprite sheets in Assets/Art/Characters/Player and Boss are made from the frames of these two packs.
+  Block, dash, stunned, hurt, death and phase 2 of the boss and similar movements were derived from those frames with an editor script.
+
+Sword sounds
+------------
+- "SwordSoundPack" by Edoardo Gigante (Unity Asset Store)                   Assets/SwordSoundPack
+  Link: https://assetstore.unity.com/packages/package/177824
+  Slash = SWORD_14, heavy slash = SWORD_16, hit = SWORD_09, block = SWORD_20, parry = SWORD_01 (shortened copies in Assets/Audio)
+
+Music
+-----
+- Phase 1: "Spear of Justice" by Toby Fox, from the game UNDERTALE          Assets/Audio/Spear Of Justice.mp3
+- Phase 2: "Battle Against a True Hero" by Toby Fox, from the game UNDERTALE Assets/Audio/Battle Against A True Hero.mp3
+  (c) Toby Fox. Used only for this non-commercial course project.
+
+Made for this project
+---------------------
+The assets below were created for this project with the help of Claude (Anthropic's AI assistant).
+They are drawn / synthesized by the C# editor scripts in Assets/Editor.
+
+- Minions (small wood creatures)                       Assets/Art/Characters/Minion
+- Parallax forest background layers                    Assets/Art/Background
+- Ground, platforms and old trees                      Assets/Art/Environment
+- Projectiles and particle textures                    Assets/Art/Effects
+- Health bar, panel and button graphics                Assets/Art/UI
+- "Akira Pixel" font of the UI (5 x 7 letters)         Assets/Art/UI/Akira Pixel SDF.asset
+- All other sound effects (Sfx_*.wav)                  Assets/Audio
+
+Inspiration: the background follows the mood of a stock picture of a misty pixel forest (Shutterstock 1540693400).
+The picture itself is not included in the project.
+
+Game scripts (Assets/Scripts) and editor scripts (Assets/Editor) were also written with the help of Claude.
+
+Other
+-----
+- Liberation Sans font, SIL Open Font License 1.1, included with Unity's TextMesh Pro
+  (only used for a letter that the pixel font does not have)
+- Unity 6 (6000.6.2f1), Universal Render Pipeline, Input System, TextMesh Pro - Unity Technologies

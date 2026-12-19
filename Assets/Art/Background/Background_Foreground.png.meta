@@ -1,0 +1,1042 @@
+fileFormatVersion: 2
+guid: 3743ac90a72410341b9df3fb374103ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2655975609649122870
+    second: Background_Foreground_0
+  - first:
+      213: -2460036869380223547
+    second: Background_Foreground_1
+  - first:
+      213: 1104306960833395957
+    second: Background_Foreground_2
+  - first:
+      213: -4712188331998641398
+    second: Background_Foreground_3
+  - first:
+      213: 6390539778569755176
+    second: Background_Foreground_4
+  - first:
+      213: -8115344192361289570
+    second: Background_Foreground_5
+  - first:
+      213: 2942513380256882223
+    second: Background_Foreground_6
+  - first:
+      213: -1858475775987256797
+    second: Background_Foreground_7
+  - first:
+      213: 5134962157476703571
+    second: Background_Foreground_8
+  - first:
+      213: -4015483057617371803
+    second: Background_Foreground_9
+  - first:
+      213: -4476256795778180592
+    second: Background_Foreground_10
+  - first:
+      213: 5560783841868805258
+    second: Background_Foreground_11
+  - first:
+      213: 2897389394448076396
+    second: Background_Foreground_12
+  - first:
+      213: -5276861285257549856
+    second: Background_Foreground_13
+  - first:
+      213: 2382456302889389476
+    second: Background_Foreground_14
+  - first:
+      213: 153382073957307949
+    second: Background_Foreground_15
+  - first:
+      213: 8178808076884171294
+    second: Background_Foreground_16
+  - first:
+      213: -4003583946654369875
+    second: Background_Foreground_17
+  - first:
+      213: 6588072092455292782
+    second: Background_Foreground_18
+  - first:
+      213: 2664453153533035679
+    second: Background_Foreground_19
+  - first:
+      213: 2869873578502325436
+    second: Background_Foreground_20
+  - first:
+      213: -6319683697802822087
+    second: Background_Foreground_21
+  - first:
+      213: 2110191764650311681
+    second: Background_Foreground_22
+  - first:
+      213: -8819513143314790747
+    second: Background_Foreground_23
+  - first:
+      213: -41738005112778116
+    second: Background_Foreground_24
+  - first:
+      213: 5033179237653280241
+    second: Background_Foreground_25
+  - first:
+      213: -6977950405446418973
+    second: Background_Foreground_26
+  - first:
+      213: -5477753227180055038
+    second: Background_Foreground_27
+  - first:
+      213: -8719972376159730213
+    second: Background_Foreground_28
+  - first:
+      213: 758345332083557303
+    second: Background_Foreground_29
+  - first:
+      213: 3820299534453006265
+    second: Background_Foreground_30
+  - first:
+      213: 1187652247986020865
+    second: Background_Foreground_31
+  - first:
+      213: 7495931848893006360
+    second: Background_Foreground_32
+  - first:
+      213: 1081659325458387856
+    second: Background_Foreground_33
+  - first:
+      213: -1231014223828351222
+    second: Background_Foreground_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Background_Foreground_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ecc39bebbebd420800000000000000
+      internalID: 2655975609649122870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 49
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd4a3a40813cddd0800000000000000
+      internalID: -2460036869380223547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 12
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc377b7459435f00800000000000000
+      internalID: 1104306960833395957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a030b74ada1fa9eb0800000000000000
+      internalID: -4712188331998641398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_4
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 0
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a57a0f112cfa850800000000000000
+      internalID: 6390539778569755176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_5
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 82
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98a6483471806f80800000000000000
+      internalID: -8115344192361289570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_6
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 0
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e9b094458e5d820800000000000000
+      internalID: 2942513380256882223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3227c9cd02e5536e0800000000000000
+      internalID: -1858475775987256797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_8
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 0
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35de87340ec034740800000000000000
+      internalID: 5134962157476703571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_9
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 0
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dfd1d1f632648c0800000000000000
+      internalID: -4015483057617371803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_10
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 0
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a9634192421e1c0800000000000000
+      internalID: -4476256795778180592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_11
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 0
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84725f117fdb2d40800000000000000
+      internalID: 5560783841868805258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_12
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ecf00ad48953820800000000000000
+      internalID: 2897389394448076396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_13
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 0
+        width: 6
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7663b7e92d4c6b0800000000000000
+      internalID: -5276861285257549856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_14
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 0
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adcc9a726f201120800000000000000
+      internalID: 2382456302889389476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_15
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 0
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2653210f2ce02200800000000000000
+      internalID: 153382073957307949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_16
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 0
+        width: 14
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ad6ccdc96f08170800000000000000
+      internalID: 8178808076884171294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_17
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 0
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7b537cc996078c0800000000000000
+      internalID: -4003583946654369875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 0
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f4679b9a88d6b50800000000000000
+      internalID: 6588072092455292782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_19
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 7
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f948109b60a0af420800000000000000
+      internalID: 2664453153533035679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_20
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 0
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb409ec70d6d3d720800000000000000
+      internalID: 2869873578502325436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_21
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 0
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93eb2a3f829fb48a0800000000000000
+      internalID: -6319683697802822087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_22
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 74
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100cfebca38e84d10800000000000000
+      internalID: 2110191764650311681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_23
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 0
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a645d0268bca9580800000000000000
+      internalID: -8819513143314790747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_24
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c729e976187bb6ff0800000000000000
+      internalID: -41738005112778116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_25
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5f13789d179d540800000000000000
+      internalID: 5033179237653280241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_26
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 0
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edb217b317592f90800000000000000
+      internalID: -6977950405446418973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_27
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 0
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206eea6567c1bf3b0800000000000000
+      internalID: -5477753227180055038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_28
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 0
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5c7c3035f6cf680800000000000000
+      internalID: -8719972376159730213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_29
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b38ae7cf0f268a00800000000000000
+      internalID: 758345332083557303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_30
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf59ae8f2e640530800000000000000
+      internalID: 3820299534453006265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_31
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 0
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102a6e55d636b7010800000000000000
+      internalID: 1187652247986020865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_32
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 9
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8120ec92d46e60860800000000000000
+      internalID: 7495931848893006360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_33
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 0
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0939fe5fc63d20f00800000000000000
+      internalID: 1081659325458387856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background_Foreground_34
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 0
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07024be51f8aeee0800000000000000
+      internalID: -1231014223828351222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Background_Foreground_0: 2655975609649122870
+      Background_Foreground_1: -2460036869380223547
+      Background_Foreground_10: -4476256795778180592
+      Background_Foreground_11: 5560783841868805258
+      Background_Foreground_12: 2897389394448076396
+      Background_Foreground_13: -5276861285257549856
+      Background_Foreground_14: 2382456302889389476
+      Background_Foreground_15: 153382073957307949
+      Background_Foreground_16: 8178808076884171294
+      Background_Foreground_17: -4003583946654369875
+      Background_Foreground_18: 6588072092455292782
+      Background_Foreground_19: 2664453153533035679
+      Background_Foreground_2: 1104306960833395957
+      Background_Foreground_20: 2869873578502325436
+      Background_Foreground_21: -6319683697802822087
+      Background_Foreground_22: 2110191764650311681
+      Background_Foreground_23: -8819513143314790747
+      Background_Foreground_24: -41738005112778116
+      Background_Foreground_25: 5033179237653280241
+      Background_Foreground_26: -6977950405446418973
+      Background_Foreground_27: -5477753227180055038
+      Background_Foreground_28: -8719972376159730213
+      Background_Foreground_29: 758345332083557303
+      Background_Foreground_3: -4712188331998641398
+      Background_Foreground_30: 3820299534453006265
+      Background_Foreground_31: 1187652247986020865
+      Background_Foreground_32: 7495931848893006360
+      Background_Foreground_33: 1081659325458387856
+      Background_Foreground_34: -1231014223828351222
+      Background_Foreground_4: 6390539778569755176
+      Background_Foreground_5: -8115344192361289570
+      Background_Foreground_6: 2942513380256882223
+      Background_Foreground_7: -1858475775987256797
+      Background_Foreground_8: 5134962157476703571
+      Background_Foreground_9: -4015483057617371803
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
