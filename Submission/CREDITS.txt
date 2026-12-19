@@ -25,7 +25,7 @@ Music
 
 Made for this project
 ---------------------
-The assets below were created for this project with the help of Claude (Anthropic's AI assistant).
+The assets below were created for this project.
 They are drawn / synthesized by the C# editor scripts in Assets/Editor.
 
 - Minions (small wood creatures)                       Assets/Art/Characters/Minion
@@ -38,8 +38,6 @@ They are drawn / synthesized by the C# editor scripts in Assets/Editor.
 
 Inspiration: the background follows the mood of a stock picture of a misty pixel forest (Shutterstock 1540693400).
 The picture itself is not included in the project.
-
-Game scripts (Assets/Scripts) and editor scripts (Assets/Editor) were also written with the help of Claude.
 
 Other
 -----
