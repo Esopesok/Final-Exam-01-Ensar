@@ -9,7 +9,7 @@ Third-party art
   Link: https://assetstore.unity.com/packages/package/313865
 
   The sprite sheets in Assets/Art/Characters/Player and Boss are made from the frames of these two packs.
-  Block, dash, stunned, hurt, death and phase 2 of the boss and similar movements were derived from those frames with an editor script.
+  Block, dash, stunned, hurt, death and phase 2 of the boss and similar movements were derived from those frames with an editor script (also made with Claude).
 
 Sword sounds
 ------------
@@ -23,10 +23,10 @@ Music
 - Phase 2: "Battle Against a True Hero" by Toby Fox, from the game UNDERTALE Assets/Audio/Battle Against A True Hero.mp3
   (c) Toby Fox. Used only for this non-commercial course project.
 
-Made for this project
----------------------
-The assets below were created for this project.
-They are drawn / synthesized by the C# editor scripts in Assets/Editor.
+Made for this project with AI (Claude)
+-------------------------------------
+The assets below were not downloaded. They were made with Claude (Anthropic) for this project:
+they are drawn / synthesized by the C# editor scripts in Assets/Editor.
 
 - Minions (small wood creatures)                       Assets/Art/Characters/Minion
 - Parallax forest background layers                    Assets/Art/Background
@@ -38,6 +38,10 @@ They are drawn / synthesized by the C# editor scripts in Assets/Editor.
 
 Inspiration: the background follows the mood of a stock picture of a misty pixel forest (Shutterstock 1540693400).
 The picture itself is not included in the project.
+
+Code
+----
+- C# scripts (Assets/Scripts, Assets/Editor): Ensar, with help from Claude (AI)
 
 Other
 -----
