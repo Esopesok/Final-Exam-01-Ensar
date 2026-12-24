@@ -1,50 +1,34 @@
-BOSS FIGHT 2D - ASSET CREDITS
-=============================
+CREDITS - Boss Fight 2D
 
-Third-party art
----------------
-- Player character: "Martial Hero" asset pack by Luiz Melo, licence CC0 (Assets/Martial Hero/License.txt)
-  Link: https://assetstore.unity.com/packages/package/170422
-- Boss: "Wooden Arakocra" asset pack by Marcelo de Morais (MMDevelopers)     Assets/MMDevelopers
-  Link: https://assetstore.unity.com/packages/package/313865
+From the Unity Asset Store:
 
-  The sprite sheets in Assets/Art/Characters/Player and Boss are made from the frames of these two packs.
-  Block, dash, stunned, hurt, death and phase 2 of the boss and similar movements were derived from those frames with an editor script (also made with Claude).
+- Player: Martial Hero by Luiz Melo
+  https://assetstore.unity.com/packages/package/170422
+- Boss: Wooden Arakocra by Marcelo de Morais (MMDevelopers)
+  https://assetstore.unity.com/packages/package/313865
+- Sword sounds: SwordSoundPack by Edoardo Gigante
+  https://assetstore.unity.com/packages/package/177824
 
-Sword sounds
-------------
-- "SwordSoundPack" by Edoardo Gigante (Unity Asset Store)                   Assets/SwordSoundPack
-  Link: https://assetstore.unity.com/packages/package/177824
-  Slash = SWORD_14, heavy slash = SWORD_16, hit = SWORD_09, block = SWORD_20, parry = SWORD_01 (shortened copies in Assets/Audio)
+Some animations were not in the packs (block, dash, stunned, phase 2 of the boss...).
+Those were made from the frames of the same packs, with help from Claude (AI).
 
-Music
------
-- Phase 1: "Spear of Justice" by Toby Fox, from the game UNDERTALE          Assets/Audio/Spear Of Justice.mp3
-- Phase 2: "Battle Against a True Hero" by Toby Fox, from the game UNDERTALE Assets/Audio/Battle Against A True Hero.mp3
-  (c) Toby Fox. Used only for this non-commercial course project.
+Music:
 
-Made for this project with AI (Claude)
--------------------------------------
-The assets below were not downloaded. They were made with Claude (Anthropic) for this project:
-they are drawn / synthesized by the C# editor scripts in Assets/Editor.
+- Phase 1: Spear of Justice by Toby Fox (UNDERTALE)
+- Phase 2: Battle Against a True Hero by Toby Fox (UNDERTALE)
+I only used the music for this school project.
 
-- Minions (small wood creatures)                       Assets/Art/Characters/Minion
-- Parallax forest background layers                    Assets/Art/Background
-- Ground, platforms and old trees                      Assets/Art/Environment
-- Projectiles and particle textures                    Assets/Art/Effects
-- Health bar, panel and button graphics                Assets/Art/UI
-- "Akira Pixel" font of the UI (5 x 7 letters)         Assets/Art/UI/Akira Pixel SDF.asset
-- All other sound effects (Sfx_*.wav)                  Assets/Audio
+Made for this game with Claude (AI):
 
-Inspiration: the background follows the mood of a stock picture of a misty pixel forest (Shutterstock 1540693400).
-The picture itself is not included in the project.
+- Minions
+- Forest background (I used a misty pixel forest picture from Shutterstock as an example, 1540693400. The picture is not in the project.)
+- Ground, platforms and trees
+- Projectiles and particles
+- Health bars, panel, button and the pixel font
+- The other sound effects (jump, dash, explosion, win, lose...)
 
-Code
-----
-- C# scripts (Assets/Scripts, Assets/Editor): Ensar, with help from Claude (AI)
+Code:
 
-Other
------
-- Liberation Sans font, SIL Open Font License 1.1, included with Unity's TextMesh Pro
-  (only used for a letter that the pixel font does not have)
-- Unity 6 (6000.6.2f1), Universal Render Pipeline, Input System, TextMesh Pro - Unity Technologies
+- Ensar, with help from Claude (AI)
+
+Also used: Unity 6, TextMesh Pro and its Liberation Sans font (SIL Open Font License).
